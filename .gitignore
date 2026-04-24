@@ -1,0 +1,14 @@
+# Dépendances (trop lourd pour GitHub)
+node_modules/
+
+# Dossier de production (généré automatiquement)
+dist/
+build/
+
+# Variables d'environnement (contient tes mots de passe DB)
+.env
+.env.local
+
+# Fichiers système
+.DS_Store
+Thumbs.db
